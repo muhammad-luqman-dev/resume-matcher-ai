@@ -1,0 +1,300 @@
+{"candidate_id": "C001", "city": "Rawalpindi", "years_exp": 5, "raw_skills": ["Python", "Machine Learning", "React"], "resume_text": "5 years of experience. Skills: Python, Machine Learning, React."}
+{"candidate_id": "C002", "city": "Peshawar", "years_exp": 0, "raw_skills": ["Git"], "resume_text": "0 years of experience. Skills: Git."}
+{"candidate_id": "C003", "city": "Islamabad", "years_exp": 0, "raw_skills": ["Mongo"], "resume_text": "0 years of experience. Skills: Mongo."}
+{"candidate_id": "C004", "city": "Karachi", "years_exp": 0, "raw_skills": ["Git"], "resume_text": "0 years of experience. Skills: Git."}
+{"candidate_id": "C005", "city": "Peshawar", "years_exp": 3, "raw_skills": ["python ", "Git", "Node.js", "mongo db", "React"], "resume_text": "3 years of experience. Skills: python , Git, Node.js, mongo db, React."}
+{"candidate_id": "C006", "city": "Rawalpindi", "years_exp": 2, "raw_skills": ["machine learning ", "git", "React"], "resume_text": "2 years of experience. Skills: machine learning , git, React."}
+{"candidate_id": "C007", "city": "Lahore", "years_exp": 2, "raw_skills": ["git", "PYTHON", "Sql "], "resume_text": "2 years of experience. Skills: git, PYTHON, Sql ."}
+{"candidate_id": "C008", "city": "Karachi", "years_exp": 3, "raw_skills": ["NodeJS", "Python", "Machine Learning", "Docker"], "resume_text": "3 years of experience. Skills: NodeJS, Python, Machine Learning, Docker."}
+{"candidate_id": "C009", "city": "Rawalpindi", "years_exp": 1, "raw_skills": ["ML", "node js", "React.js ", "DOCKER", "Git", "Sql "], "resume_text": "1 years of experience. Skills: ML, node js, React.js , DOCKER, Git, Sql ."}
+{"candidate_id": "C010", "city": "Karachi", "years_exp": 0, "raw_skills": ["ReactJS"], "resume_text": "0 years of experience. Skills: ReactJS."}
+{"candidate_id": "C011", "city": "Peshawar", "years_exp": 1, "raw_skills": ["Machine Learning", "git", "python ", "NodeJS"], "resume_text": "1 years of experience. Skills: Machine Learning, git, python , NodeJS."}
+{"candidate_id": "C012", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["mongo db", "ML"], "resume_text": "0 years of experience. Skills: mongo db, ML."}
+{"candidate_id": "C013", "city": "Karachi", "years_exp": 2, "raw_skills": ["Sql ", "NodeJS", "GIT ", "DOCKER"], "resume_text": "2 years of experience. Skills: Sql , NodeJS, GIT , DOCKER."}
+{"candidate_id": "C014", "city": "Karachi", "years_exp": 3, "raw_skills": ["Machine Learning", "Node.js", "Git", "Sql ", "MongoDB", "PYTHON"], "resume_text": "3 years of experience. Skills: Machine Learning, Node.js, Git, Sql , MongoDB, PYTHON."}
+{"candidate_id": "C015", "city": "Islamabad", "years_exp": 3, "raw_skills": ["git", "Mongo", "sql"], "resume_text": "3 years of experience. Skills: git, Mongo, sql."}
+{"candidate_id": "C016", "city": "Peshawar", "years_exp": 8, "raw_skills": ["NodeJS", "machine learning ", "sql"], "resume_text": "8 years of experience. Skills: NodeJS, machine learning , sql."}
+{"candidate_id": "C017", "city": "Kohat", "years_exp": 1, "raw_skills": ["React", "Mongo", "python ", "DOCKER", "node js", "Sql "], "resume_text": "1 years of experience. Skills: React, Mongo, python , DOCKER, node js, Sql ."}
+{"candidate_id": "C018", "city": "Islamabad", "years_exp": 0, "raw_skills": ["React.js ", "SQL"], "resume_text": "0 years of experience. Skills: React.js , SQL."}
+{"candidate_id": "C019", "city": "Peshawar", "years_exp": 1, "raw_skills": ["Python", "DOCKER", "React", "Machine Learning", "node js", "git"], "resume_text": "1 years of experience. Skills: Python, DOCKER, React, Machine Learning, node js, git."}
+{"candidate_id": "C020", "city": "Karachi", "years_exp": 8, "raw_skills": ["React", "ML", "Mongo", "Sql "], "resume_text": "8 years of experience. Skills: React, ML, Mongo, Sql ."}
+{"candidate_id": "C021", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["sql"], "resume_text": "0 years of experience. Skills: sql."}
+{"candidate_id": "C022", "city": "Islamabad", "years_exp": 5, "raw_skills": ["Docker", "SQL", "mongo db", "Python", "node js"], "resume_text": "5 years of experience. Skills: Docker, SQL, mongo db, Python, node js."}
+{"candidate_id": "C023", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["Python"], "resume_text": "0 years of experience. Skills: Python."}
+{"candidate_id": "C024", "city": "Kohat", "years_exp": 5, "raw_skills": ["mongo db", "Python", "GIT "], "resume_text": "5 years of experience. Skills: mongo db, Python, GIT ."}
+{"candidate_id": "C025", "city": "Karachi", "years_exp": 1, "raw_skills": ["mongo db", "sql", "Node.js", "Git", "Docker", "PYTHON"], "resume_text": "1 years of experience. Skills: mongo db, sql, Node.js, Git, Docker, PYTHON."}
+{"candidate_id": "C026", "city": "Kohat", "years_exp": 1, "raw_skills": ["git", "Mongo", "ML", "Python", "SQL", "Docker"], "resume_text": "1 years of experience. Skills: git, Mongo, ML, Python, SQL, Docker."}
+{"candidate_id": "C027", "city": "Islamabad", "years_exp": 3, "raw_skills": ["React", "mongo db", "node js", "Docker", "Git", "PYTHON"], "resume_text": "3 years of experience. Skills: React, mongo db, node js, Docker, Git, PYTHON."}
+{"candidate_id": "C028", "city": "Karachi", "years_exp": 8, "raw_skills": ["Node.js", "git", "docker "], "resume_text": "8 years of experience. Skills: Node.js, git, docker ."}
+{"candidate_id": "C029", "city": "Karachi", "years_exp": 0, "raw_skills": ["python ", "Node.js"], "resume_text": "0 years of experience. Skills: python , Node.js."}
+{"candidate_id": "C030", "city": "Islamabad", "years_exp": 1, "raw_skills": ["SQL", "mongo db", "Machine Learning", "Docker", "GIT ", "PYTHON"], "resume_text": "1 years of experience. Skills: SQL, mongo db, Machine Learning, Docker, GIT , PYTHON."}
+{"candidate_id": "C031", "city": "Islamabad", "years_exp": 0, "raw_skills": ["PYTHON", "docker "], "resume_text": "0 years of experience. Skills: PYTHON, docker ."}
+{"candidate_id": "C032", "city": "Kohat", "years_exp": 8, "raw_skills": ["Python", "Sql ", "Docker", "node js"], "resume_text": "8 years of experience. Skills: Python, Sql , Docker, node js."}
+{"candidate_id": "C033", "city": "Karachi", "years_exp": 2, "raw_skills": ["MongoDB", "Sql ", "Git"], "resume_text": "2 years of experience. Skills: MongoDB, Sql , Git."}
+{"candidate_id": "C034", "city": "Lahore", "years_exp": 5, "raw_skills": ["sql", "NodeJS", "Machine Learning", "React.js ", "GIT "], "resume_text": "5 years of experience. Skills: sql, NodeJS, Machine Learning, React.js , GIT ."}
+{"candidate_id": "C035", "city": "Kohat", "years_exp": 2, "raw_skills": ["Node.js", "PYTHON", "MongoDB", "Sql ", "git"], "resume_text": "2 years of experience. Skills: Node.js, PYTHON, MongoDB, Sql , git."}
+{"candidate_id": "C036", "city": "Rawalpindi", "years_exp": 1, "raw_skills": ["MongoDB", "ReactJS", "GIT "], "resume_text": "1 years of experience. Skills: MongoDB, ReactJS, GIT ."}
+{"candidate_id": "C037", "city": "Peshawar", "years_exp": 1, "raw_skills": ["SQL", "ML", "Python"], "resume_text": "1 years of experience. Skills: SQL, ML, Python."}
+{"candidate_id": "C038", "city": "Rawalpindi", "years_exp": 5, "raw_skills": ["Sql ", "ReactJS", "Docker", "node js"], "resume_text": "5 years of experience. Skills: Sql , ReactJS, Docker, node js."}
+{"candidate_id": "C039", "city": "Rawalpindi", "years_exp": 8, "raw_skills": ["docker ", "React", "Python", "ML", "MongoDB"], "resume_text": "8 years of experience. Skills: docker , React, Python, ML, MongoDB."}
+{"candidate_id": "C040", "city": "Rawalpindi", "years_exp": 1, "raw_skills": ["DOCKER", "SQL", "Machine Learning", "MongoDB"], "resume_text": "1 years of experience. Skills: DOCKER, SQL, Machine Learning, MongoDB."}
+{"candidate_id": "C041", "city": "Islamabad", "years_exp": 0, "raw_skills": ["machine learning "], "resume_text": "0 years of experience. Skills: machine learning ."}
+{"candidate_id": "C042", "city": "Peshawar", "years_exp": 0, "raw_skills": ["ReactJS", "python "], "resume_text": "0 years of experience. Skills: ReactJS, python ."}
+{"candidate_id": "C043", "city": "Kohat", "years_exp": 1, "raw_skills": ["Mongo", "ML", "PYTHON", "React.js "], "resume_text": "1 years of experience. Skills: Mongo, ML, PYTHON, React.js ."}
+{"candidate_id": "C044", "city": "Peshawar", "years_exp": 0, "raw_skills": ["ReactJS"], "resume_text": "0 years of experience. Skills: ReactJS."}
+{"candidate_id": "C045", "city": "Kohat", "years_exp": 0, "raw_skills": ["GIT ", "DOCKER"], "resume_text": "0 years of experience. Skills: GIT , DOCKER."}
+{"candidate_id": "C046", "city": "Lahore", "years_exp": 1, "raw_skills": ["Node.js", "MongoDB", "python ", "git"], "resume_text": "1 years of experience. Skills: Node.js, MongoDB, python , git."}
+{"candidate_id": "C047", "city": "Lahore", "years_exp": 8, "raw_skills": ["mongo db", "python ", "ML", "Node.js"], "resume_text": "8 years of experience. Skills: mongo db, python , ML, Node.js."}
+{"candidate_id": "C048", "city": "Rawalpindi", "years_exp": 1, "raw_skills": ["ML", "Python", "Git", "React.js ", "NodeJS", "sql"], "resume_text": "1 years of experience. Skills: ML, Python, Git, React.js , NodeJS, sql."}
+{"candidate_id": "C049", "city": "Karachi", "years_exp": 8, "raw_skills": ["GIT ", "SQL", "docker ", "Python", "Mongo"], "resume_text": "8 years of experience. Skills: GIT , SQL, docker , Python, Mongo."}
+{"candidate_id": "C050", "city": "Peshawar", "years_exp": 0, "raw_skills": ["ML"], "resume_text": "0 years of experience. Skills: ML."}
+{"candidate_id": "C051", "city": "Lahore", "years_exp": 5, "raw_skills": ["machine learning ", "docker ", "python ", "ReactJS", "Sql "], "resume_text": "5 years of experience. Skills: machine learning , docker , python , ReactJS, Sql ."}
+{"candidate_id": "C052", "city": "Islamabad", "years_exp": 3, "raw_skills": ["Mongo", "DOCKER", "Machine Learning", "GIT "], "resume_text": "3 years of experience. Skills: Mongo, DOCKER, Machine Learning, GIT ."}
+{"candidate_id": "C053", "city": "Rawalpindi", "years_exp": 1, "raw_skills": ["PYTHON", "React.js ", "git", "NodeJS", "mongo db", "ML"], "resume_text": "1 years of experience. Skills: PYTHON, React.js , git, NodeJS, mongo db, ML."}
+{"candidate_id": "C054", "city": "Islamabad", "years_exp": 0, "raw_skills": ["React", "ML"], "resume_text": "0 years of experience. Skills: React, ML."}
+{"candidate_id": "C055", "city": "Karachi", "years_exp": 5, "raw_skills": ["Node.js", "Git", "Docker", "React", "Machine Learning"], "resume_text": "5 years of experience. Skills: Node.js, Git, Docker, React, Machine Learning."}
+{"candidate_id": "C056", "city": "Rawalpindi", "years_exp": 3, "raw_skills": ["DOCKER", "MongoDB", "machine learning "], "resume_text": "3 years of experience. Skills: DOCKER, MongoDB, machine learning ."}
+{"candidate_id": "C057", "city": "Islamabad", "years_exp": 2, "raw_skills": ["Git", "Node.js", "DOCKER", "PYTHON", "sql", "Machine Learning"], "resume_text": "2 years of experience. Skills: Git, Node.js, DOCKER, PYTHON, sql, Machine Learning."}
+{"candidate_id": "C058", "city": "Karachi", "years_exp": 0, "raw_skills": ["Docker"], "resume_text": "0 years of experience. Skills: Docker."}
+{"candidate_id": "C059", "city": "Karachi", "years_exp": 5, "raw_skills": ["DOCKER", "sql", "Machine Learning", "GIT ", "mongo db"], "resume_text": "5 years of experience. Skills: DOCKER, sql, Machine Learning, GIT , mongo db."}
+{"candidate_id": "C060", "city": "Peshawar", "years_exp": 1, "raw_skills": ["Sql ", "Git", "docker ", "mongo db"], "resume_text": "1 years of experience. Skills: Sql , Git, docker , mongo db."}
+{"candidate_id": "C061", "city": "Kohat", "years_exp": 5, "raw_skills": ["MongoDB", "React", "Git", "ML", "PYTHON"], "resume_text": "5 years of experience. Skills: MongoDB, React, Git, ML, PYTHON."}
+{"candidate_id": "C062", "city": "Kohat", "years_exp": 5, "raw_skills": ["node js", "mongo db", "git", "React"], "resume_text": "5 years of experience. Skills: node js, mongo db, git, React."}
+{"candidate_id": "C063", "city": "Rawalpindi", "years_exp": 8, "raw_skills": ["Git", "docker ", "sql", "python ", "mongo db", "node js"], "resume_text": "8 years of experience. Skills: Git, docker , sql, python , mongo db, node js."}
+{"candidate_id": "C064", "city": "Rawalpindi", "years_exp": 5, "raw_skills": ["docker ", "Node.js", "ReactJS", "mongo db"], "resume_text": "5 years of experience. Skills: docker , Node.js, ReactJS, mongo db."}
+{"candidate_id": "C065", "city": "Karachi", "years_exp": 5, "raw_skills": ["React.js ", "GIT ", "Mongo", "Node.js", "Python", "Sql "], "resume_text": "5 years of experience. Skills: React.js , GIT , Mongo, Node.js, Python, Sql ."}
+{"candidate_id": "C066", "city": "Lahore", "years_exp": 0, "raw_skills": ["ReactJS", "python "], "resume_text": "0 years of experience. Skills: ReactJS, python ."}
+{"candidate_id": "C067", "city": "Karachi", "years_exp": 0, "raw_skills": ["ML", "ReactJS"], "resume_text": "0 years of experience. Skills: ML, ReactJS."}
+{"candidate_id": "C068", "city": "Kohat", "years_exp": 1, "raw_skills": ["DOCKER", "Python", "ML"], "resume_text": "1 years of experience. Skills: DOCKER, Python, ML."}
+{"candidate_id": "C069", "city": "Islamabad", "years_exp": 5, "raw_skills": ["Python", "Git", "Docker"], "resume_text": "5 years of experience. Skills: Python, Git, Docker."}
+{"candidate_id": "C070", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["ReactJS"], "resume_text": "0 years of experience. Skills: ReactJS."}
+{"candidate_id": "C071", "city": "Lahore", "years_exp": 0, "raw_skills": ["DOCKER"], "resume_text": "0 years of experience. Skills: DOCKER."}
+{"candidate_id": "C072", "city": "Islamabad", "years_exp": 8, "raw_skills": ["ReactJS", "SQL", "GIT ", "Python", "NodeJS"], "resume_text": "8 years of experience. Skills: ReactJS, SQL, GIT , Python, NodeJS."}
+{"candidate_id": "C073", "city": "Peshawar", "years_exp": 5, "raw_skills": ["GIT ", "ML", "node js", "PYTHON", "Docker", "Sql "], "resume_text": "5 years of experience. Skills: GIT , ML, node js, PYTHON, Docker, Sql ."}
+{"candidate_id": "C074", "city": "Rawalpindi", "years_exp": 1, "raw_skills": ["ML", "Python", "sql", "ReactJS", "GIT ", "NodeJS"], "resume_text": "1 years of experience. Skills: ML, Python, sql, ReactJS, GIT , NodeJS."}
+{"candidate_id": "C075", "city": "Lahore", "years_exp": 0, "raw_skills": ["React.js ", "machine learning "], "resume_text": "0 years of experience. Skills: React.js , machine learning ."}
+{"candidate_id": "C076", "city": "Islamabad", "years_exp": 3, "raw_skills": ["Docker", "MongoDB", "ML", "sql", "React", "NodeJS"], "resume_text": "3 years of experience. Skills: Docker, MongoDB, ML, sql, React, NodeJS."}
+{"candidate_id": "C077", "city": "Rawalpindi", "years_exp": 3, "raw_skills": ["Machine Learning", "python ", "mongo db", "ReactJS", "NodeJS", "DOCKER"], "resume_text": "3 years of experience. Skills: Machine Learning, python , mongo db, ReactJS, NodeJS, DOCKER."}
+{"candidate_id": "C078", "city": "Islamabad", "years_exp": 1, "raw_skills": ["Mongo", "python ", "NodeJS"], "resume_text": "1 years of experience. Skills: Mongo, python , NodeJS."}
+{"candidate_id": "C079", "city": "Kohat", "years_exp": 8, "raw_skills": ["docker ", "Machine Learning", "Git", "mongo db"], "resume_text": "8 years of experience. Skills: docker , Machine Learning, Git, mongo db."}
+{"candidate_id": "C080", "city": "Karachi", "years_exp": 2, "raw_skills": ["sql", "machine learning ", "DOCKER", "ReactJS"], "resume_text": "2 years of experience. Skills: sql, machine learning , DOCKER, ReactJS."}
+{"candidate_id": "C081", "city": "Lahore", "years_exp": 5, "raw_skills": ["ML", "Docker", "MongoDB", "React.js ", "SQL"], "resume_text": "5 years of experience. Skills: ML, Docker, MongoDB, React.js , SQL."}
+{"candidate_id": "C082", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["MongoDB"], "resume_text": "0 years of experience. Skills: MongoDB."}
+{"candidate_id": "C083", "city": "Islamabad", "years_exp": 2, "raw_skills": ["sql", "Python", "NodeJS", "React", "machine learning "], "resume_text": "2 years of experience. Skills: sql, Python, NodeJS, React, machine learning ."}
+{"candidate_id": "C084", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["PYTHON", "docker "], "resume_text": "0 years of experience. Skills: PYTHON, docker ."}
+{"candidate_id": "C085", "city": "Lahore", "years_exp": 0, "raw_skills": ["Node.js", "GIT "], "resume_text": "0 years of experience. Skills: Node.js, GIT ."}
+{"candidate_id": "C086", "city": "Rawalpindi", "years_exp": 2, "raw_skills": ["Docker", "React", "NodeJS", "python ", "Git", "machine learning "], "resume_text": "2 years of experience. Skills: Docker, React, NodeJS, python , Git, machine learning ."}
+{"candidate_id": "C087", "city": "Peshawar", "years_exp": 5, "raw_skills": ["ReactJS", "Node.js", "SQL"], "resume_text": "5 years of experience. Skills: ReactJS, Node.js, SQL."}
+{"candidate_id": "C088", "city": "Peshawar", "years_exp": 3, "raw_skills": ["mongo db", "GIT ", "sql", "docker ", "machine learning ", "node js"], "resume_text": "3 years of experience. Skills: mongo db, GIT , sql, docker , machine learning , node js."}
+{"candidate_id": "C089", "city": "Kohat", "years_exp": 3, "raw_skills": ["mongo db", "machine learning ", "Node.js"], "resume_text": "3 years of experience. Skills: mongo db, machine learning , Node.js."}
+{"candidate_id": "C090", "city": "Peshawar", "years_exp": 0, "raw_skills": ["Node.js"], "resume_text": "0 years of experience. Skills: Node.js."}
+{"candidate_id": "C091", "city": "Lahore", "years_exp": 2, "raw_skills": ["docker ", "React.js ", "python ", "Node.js", "GIT ", "MongoDB"], "resume_text": "2 years of experience. Skills: docker , React.js , python , Node.js, GIT , MongoDB."}
+{"candidate_id": "C092", "city": "Peshawar", "years_exp": 8, "raw_skills": ["GIT ", "Python", "sql", "Node.js"], "resume_text": "8 years of experience. Skills: GIT , Python, sql, Node.js."}
+{"candidate_id": "C093", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["Sql "], "resume_text": "0 years of experience. Skills: Sql ."}
+{"candidate_id": "C094", "city": "Peshawar", "years_exp": 8, "raw_skills": ["docker ", "PYTHON", "Mongo", "ReactJS", "ML"], "resume_text": "8 years of experience. Skills: docker , PYTHON, Mongo, ReactJS, ML."}
+{"candidate_id": "C095", "city": "Peshawar", "years_exp": 3, "raw_skills": ["GIT ", "ML", "React"], "resume_text": "3 years of experience. Skills: GIT , ML, React."}
+{"candidate_id": "C096", "city": "Peshawar", "years_exp": 0, "raw_skills": ["Sql "], "resume_text": "0 years of experience. Skills: Sql ."}
+{"candidate_id": "C097", "city": "Rawalpindi", "years_exp": 8, "raw_skills": ["docker ", "SQL", "machine learning ", "mongo db"], "resume_text": "8 years of experience. Skills: docker , SQL, machine learning , mongo db."}
+{"candidate_id": "C098", "city": "Karachi", "years_exp": 8, "raw_skills": ["node js", "MongoDB", "React", "git", "ML", "DOCKER"], "resume_text": "8 years of experience. Skills: node js, MongoDB, React, git, ML, DOCKER."}
+{"candidate_id": "C099", "city": "Karachi", "years_exp": 1, "raw_skills": ["Python", "mongo db", "DOCKER", "React", "Sql ", "node js"], "resume_text": "1 years of experience. Skills: Python, mongo db, DOCKER, React, Sql , node js."}
+{"candidate_id": "C100", "city": "Karachi", "years_exp": 2, "raw_skills": ["Mongo", "sql", "React.js "], "resume_text": "2 years of experience. Skills: Mongo, sql, React.js ."}
+{"candidate_id": "C101", "city": "Rawalpindi", "years_exp": 8, "raw_skills": ["MongoDB", "ReactJS", "sql"], "resume_text": "8 years of experience. Skills: MongoDB, ReactJS, sql."}
+{"candidate_id": "C102", "city": "Lahore", "years_exp": 2, "raw_skills": ["Python", "machine learning ", "SQL"], "resume_text": "2 years of experience. Skills: Python, machine learning , SQL."}
+{"candidate_id": "C103", "city": "Rawalpindi", "years_exp": 3, "raw_skills": ["Git", "python ", "Node.js"], "resume_text": "3 years of experience. Skills: Git, python , Node.js."}
+{"candidate_id": "C104", "city": "Karachi", "years_exp": 8, "raw_skills": ["DOCKER", "ML", "ReactJS", "sql"], "resume_text": "8 years of experience. Skills: DOCKER, ML, ReactJS, sql."}
+{"candidate_id": "C105", "city": "Islamabad", "years_exp": 0, "raw_skills": ["React", "Mongo"], "resume_text": "0 years of experience. Skills: React, Mongo."}
+{"candidate_id": "C106", "city": "Rawalpindi", "years_exp": 5, "raw_skills": ["node js", "ReactJS", "MongoDB", "git"], "resume_text": "5 years of experience. Skills: node js, ReactJS, MongoDB, git."}
+{"candidate_id": "C107", "city": "Rawalpindi", "years_exp": 1, "raw_skills": ["React.js ", "Mongo", "sql", "git", "docker ", "Node.js"], "resume_text": "1 years of experience. Skills: React.js , Mongo, sql, git, docker , Node.js."}
+{"candidate_id": "C108", "city": "Lahore", "years_exp": 0, "raw_skills": ["mongo db", "Git"], "resume_text": "0 years of experience. Skills: mongo db, Git."}
+{"candidate_id": "C109", "city": "Peshawar", "years_exp": 5, "raw_skills": ["Git", "Mongo", "machine learning ", "NodeJS", "Docker", "python "], "resume_text": "5 years of experience. Skills: Git, Mongo, machine learning , NodeJS, Docker, python ."}
+{"candidate_id": "C110", "city": "Rawalpindi", "years_exp": 3, "raw_skills": ["python ", "ML", "NodeJS", "Mongo", "GIT ", "docker "], "resume_text": "3 years of experience. Skills: python , ML, NodeJS, Mongo, GIT , docker ."}
+{"candidate_id": "C111", "city": "Karachi", "years_exp": 0, "raw_skills": ["GIT ", "React.js "], "resume_text": "0 years of experience. Skills: GIT , React.js ."}
+{"candidate_id": "C112", "city": "Rawalpindi", "years_exp": 8, "raw_skills": ["node js", "docker ", "Machine Learning"], "resume_text": "8 years of experience. Skills: node js, docker , Machine Learning."}
+{"candidate_id": "C113", "city": "Peshawar", "years_exp": 0, "raw_skills": ["node js", "GIT "], "resume_text": "0 years of experience. Skills: node js, GIT ."}
+{"candidate_id": "C114", "city": "Karachi", "years_exp": 2, "raw_skills": ["SQL", "python ", "git", "ReactJS"], "resume_text": "2 years of experience. Skills: SQL, python , git, ReactJS."}
+{"candidate_id": "C115", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["GIT "], "resume_text": "0 years of experience. Skills: GIT ."}
+{"candidate_id": "C116", "city": "Karachi", "years_exp": 8, "raw_skills": ["ReactJS", "node js", "PYTHON", "SQL"], "resume_text": "8 years of experience. Skills: ReactJS, node js, PYTHON, SQL."}
+{"candidate_id": "C117", "city": "Karachi", "years_exp": 3, "raw_skills": ["mongo db", "docker ", "machine learning ", "React"], "resume_text": "3 years of experience. Skills: mongo db, docker , machine learning , React."}
+{"candidate_id": "C118", "city": "Lahore", "years_exp": 1, "raw_skills": ["NodeJS", "Mongo", "ReactJS", "Sql "], "resume_text": "1 years of experience. Skills: NodeJS, Mongo, ReactJS, Sql ."}
+{"candidate_id": "C119", "city": "Rawalpindi", "years_exp": 2, "raw_skills": ["mongo db", "DOCKER", "git", "PYTHON", "NodeJS"], "resume_text": "2 years of experience. Skills: mongo db, DOCKER, git, PYTHON, NodeJS."}
+{"candidate_id": "C120", "city": "Peshawar", "years_exp": 1, "raw_skills": ["GIT ", "React.js ", "PYTHON"], "resume_text": "1 years of experience. Skills: GIT , React.js , PYTHON."}
+{"candidate_id": "C121", "city": "Rawalpindi", "years_exp": 3, "raw_skills": ["Sql ", "Git", "node js", "docker ", "React.js ", "PYTHON"], "resume_text": "3 years of experience. Skills: Sql , Git, node js, docker , React.js , PYTHON."}
+{"candidate_id": "C122", "city": "Lahore", "years_exp": 5, "raw_skills": ["NodeJS", "ML", "Git", "PYTHON"], "resume_text": "5 years of experience. Skills: NodeJS, ML, Git, PYTHON."}
+{"candidate_id": "C123", "city": "Lahore", "years_exp": 5, "raw_skills": ["Node.js", "React", "Git", "Mongo"], "resume_text": "5 years of experience. Skills: Node.js, React, Git, Mongo."}
+{"candidate_id": "C124", "city": "Rawalpindi", "years_exp": 3, "raw_skills": ["React", "docker ", "MongoDB", "Git", "SQL"], "resume_text": "3 years of experience. Skills: React, docker , MongoDB, Git, SQL."}
+{"candidate_id": "C125", "city": "Lahore", "years_exp": 5, "raw_skills": ["Machine Learning", "python ", "mongo db", "GIT ", "React.js ", "DOCKER"], "resume_text": "5 years of experience. Skills: Machine Learning, python , mongo db, GIT , React.js , DOCKER."}
+{"candidate_id": "C126", "city": "Peshawar", "years_exp": 3, "raw_skills": ["machine learning ", "PYTHON", "docker ", "node js", "MongoDB", "GIT "], "resume_text": "3 years of experience. Skills: machine learning , PYTHON, docker , node js, MongoDB, GIT ."}
+{"candidate_id": "C127", "city": "Islamabad", "years_exp": 5, "raw_skills": ["SQL", "ML", "mongo db", "Python", "Node.js", "Docker"], "resume_text": "5 years of experience. Skills: SQL, ML, mongo db, Python, Node.js, Docker."}
+{"candidate_id": "C128", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["DOCKER", "React.js "], "resume_text": "0 years of experience. Skills: DOCKER, React.js ."}
+{"candidate_id": "C129", "city": "Karachi", "years_exp": 3, "raw_skills": ["ReactJS", "mongo db", "Machine Learning", "PYTHON", "git", "Docker"], "resume_text": "3 years of experience. Skills: ReactJS, mongo db, Machine Learning, PYTHON, git, Docker."}
+{"candidate_id": "C130", "city": "Karachi", "years_exp": 2, "raw_skills": ["machine learning ", "PYTHON", "docker ", "React"], "resume_text": "2 years of experience. Skills: machine learning , PYTHON, docker , React."}
+{"candidate_id": "C131", "city": "Islamabad", "years_exp": 1, "raw_skills": ["node js", "Git", "Mongo", "PYTHON"], "resume_text": "1 years of experience. Skills: node js, Git, Mongo, PYTHON."}
+{"candidate_id": "C132", "city": "Kohat", "years_exp": 0, "raw_skills": ["Machine Learning"], "resume_text": "0 years of experience. Skills: Machine Learning."}
+{"candidate_id": "C133", "city": "Kohat", "years_exp": 8, "raw_skills": ["node js", "Git", "SQL", "docker "], "resume_text": "8 years of experience. Skills: node js, Git, SQL, docker ."}
+{"candidate_id": "C134", "city": "Kohat", "years_exp": 8, "raw_skills": ["SQL", "GIT ", "NodeJS"], "resume_text": "8 years of experience. Skills: SQL, GIT , NodeJS."}
+{"candidate_id": "C135", "city": "Lahore", "years_exp": 0, "raw_skills": ["React"], "resume_text": "0 years of experience. Skills: React."}
+{"candidate_id": "C136", "city": "Islamabad", "years_exp": 8, "raw_skills": ["Machine Learning", "Python", "node js", "ReactJS"], "resume_text": "8 years of experience. Skills: Machine Learning, Python, node js, ReactJS."}
+{"candidate_id": "C137", "city": "Lahore", "years_exp": 0, "raw_skills": ["docker "], "resume_text": "0 years of experience. Skills: docker ."}
+{"candidate_id": "C138", "city": "Rawalpindi", "years_exp": 3, "raw_skills": ["DOCKER", "SQL", "node js"], "resume_text": "3 years of experience. Skills: DOCKER, SQL, node js."}
+{"candidate_id": "C139", "city": "Rawalpindi", "years_exp": 3, "raw_skills": ["docker ", "ML", "PYTHON", "Git", "mongo db"], "resume_text": "3 years of experience. Skills: docker , ML, PYTHON, Git, mongo db."}
+{"candidate_id": "C140", "city": "Lahore", "years_exp": 2, "raw_skills": ["Node.js", "React", "SQL"], "resume_text": "2 years of experience. Skills: Node.js, React, SQL."}
+{"candidate_id": "C141", "city": "Peshawar", "years_exp": 3, "raw_skills": ["GIT ", "Sql ", "docker ", "React", "Mongo"], "resume_text": "3 years of experience. Skills: GIT , Sql , docker , React, Mongo."}
+{"candidate_id": "C142", "city": "Rawalpindi", "years_exp": 8, "raw_skills": ["git", "mongo db", "NodeJS", "docker "], "resume_text": "8 years of experience. Skills: git, mongo db, NodeJS, docker ."}
+{"candidate_id": "C143", "city": "Lahore", "years_exp": 0, "raw_skills": ["GIT ", "ReactJS"], "resume_text": "0 years of experience. Skills: GIT , ReactJS."}
+{"candidate_id": "C144", "city": "Karachi", "years_exp": 0, "raw_skills": ["Node.js", "Python"], "resume_text": "0 years of experience. Skills: Node.js, Python."}
+{"candidate_id": "C145", "city": "Islamabad", "years_exp": 0, "raw_skills": ["React", "Sql "], "resume_text": "0 years of experience. Skills: React, Sql ."}
+{"candidate_id": "C146", "city": "Islamabad", "years_exp": 3, "raw_skills": ["NodeJS", "Mongo", "ReactJS", "git", "Python"], "resume_text": "3 years of experience. Skills: NodeJS, Mongo, ReactJS, git, Python."}
+{"candidate_id": "C147", "city": "Peshawar", "years_exp": 3, "raw_skills": ["React", "ML", "Mongo", "NodeJS"], "resume_text": "3 years of experience. Skills: React, ML, Mongo, NodeJS."}
+{"candidate_id": "C148", "city": "Kohat", "years_exp": 8, "raw_skills": ["Mongo", "GIT ", "DOCKER", "sql", "Python"], "resume_text": "8 years of experience. Skills: Mongo, GIT , DOCKER, sql, Python."}
+{"candidate_id": "C149", "city": "Rawalpindi", "years_exp": 1, "raw_skills": ["machine learning ", "React.js ", "python ", "Node.js", "SQL"], "resume_text": "1 years of experience. Skills: machine learning , React.js , python , Node.js, SQL."}
+{"candidate_id": "C150", "city": "Karachi", "years_exp": 5, "raw_skills": ["Node.js", "ML", "sql"], "resume_text": "5 years of experience. Skills: Node.js, ML, sql."}
+{"candidate_id": "C151", "city": "Kohat", "years_exp": 1, "raw_skills": ["machine learning ", "React.js ", "Docker", "Git"], "resume_text": "1 years of experience. Skills: machine learning , React.js , Docker, Git."}
+{"candidate_id": "C152", "city": "Karachi", "years_exp": 0, "raw_skills": ["NodeJS"], "resume_text": "0 years of experience. Skills: NodeJS."}
+{"candidate_id": "C153", "city": "Rawalpindi", "years_exp": 5, "raw_skills": ["DOCKER", "SQL", "mongo db", "ML", "React", "python "], "resume_text": "5 years of experience. Skills: DOCKER, SQL, mongo db, ML, React, python ."}
+{"candidate_id": "C154", "city": "Lahore", "years_exp": 5, "raw_skills": ["SQL", "python ", "Node.js", "MongoDB", "git", "docker "], "resume_text": "5 years of experience. Skills: SQL, python , Node.js, MongoDB, git, docker ."}
+{"candidate_id": "C155", "city": "Karachi", "years_exp": 0, "raw_skills": ["DOCKER"], "resume_text": "0 years of experience. Skills: DOCKER."}
+{"candidate_id": "C156", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["GIT "], "resume_text": "0 years of experience. Skills: GIT ."}
+{"candidate_id": "C157", "city": "Karachi", "years_exp": 0, "raw_skills": ["node js", "MongoDB"], "resume_text": "0 years of experience. Skills: node js, MongoDB."}
+{"candidate_id": "C158", "city": "Karachi", "years_exp": 0, "raw_skills": ["NodeJS", "GIT "], "resume_text": "0 years of experience. Skills: NodeJS, GIT ."}
+{"candidate_id": "C159", "city": "Karachi", "years_exp": 3, "raw_skills": ["Git", "React.js ", "python ", "Mongo", "ML", "Node.js"], "resume_text": "3 years of experience. Skills: Git, React.js , python , Mongo, ML, Node.js."}
+{"candidate_id": "C160", "city": "Karachi", "years_exp": 8, "raw_skills": ["mongo db", "DOCKER", "SQL"], "resume_text": "8 years of experience. Skills: mongo db, DOCKER, SQL."}
+{"candidate_id": "C161", "city": "Kohat", "years_exp": 8, "raw_skills": ["machine learning ", "node js", "React", "GIT ", "PYTHON"], "resume_text": "8 years of experience. Skills: machine learning , node js, React, GIT , PYTHON."}
+{"candidate_id": "C162", "city": "Islamabad", "years_exp": 8, "raw_skills": ["Machine Learning", "Docker", "git", "Node.js", "SQL"], "resume_text": "8 years of experience. Skills: Machine Learning, Docker, git, Node.js, SQL."}
+{"candidate_id": "C163", "city": "Karachi", "years_exp": 0, "raw_skills": ["React.js "], "resume_text": "0 years of experience. Skills: React.js ."}
+{"candidate_id": "C164", "city": "Islamabad", "years_exp": 2, "raw_skills": ["Machine Learning", "git", "docker ", "React.js ", "NodeJS", "mongo db"], "resume_text": "2 years of experience. Skills: Machine Learning, git, docker , React.js , NodeJS, mongo db."}
+{"candidate_id": "C165", "city": "Peshawar", "years_exp": 0, "raw_skills": ["NodeJS", "ReactJS"], "resume_text": "0 years of experience. Skills: NodeJS, ReactJS."}
+{"candidate_id": "C166", "city": "Islamabad", "years_exp": 0, "raw_skills": ["Sql ", "Python"], "resume_text": "0 years of experience. Skills: Sql , Python."}
+{"candidate_id": "C167", "city": "Kohat", "years_exp": 3, "raw_skills": ["DOCKER", "SQL", "git", "PYTHON", "mongo db", "React.js "], "resume_text": "3 years of experience. Skills: DOCKER, SQL, git, PYTHON, mongo db, React.js ."}
+{"candidate_id": "C168", "city": "Peshawar", "years_exp": 0, "raw_skills": ["NodeJS", "GIT "], "resume_text": "0 years of experience. Skills: NodeJS, GIT ."}
+{"candidate_id": "C169", "city": "Kohat", "years_exp": 3, "raw_skills": ["python ", "node js", "machine learning ", "Mongo"], "resume_text": "3 years of experience. Skills: python , node js, machine learning , Mongo."}
+{"candidate_id": "C170", "city": "Peshawar", "years_exp": 1, "raw_skills": ["Sql ", "Mongo", "git", "React", "python "], "resume_text": "1 years of experience. Skills: Sql , Mongo, git, React, python ."}
+{"candidate_id": "C171", "city": "Rawalpindi", "years_exp": 3, "raw_skills": ["SQL", "React.js ", "machine learning ", "Docker", "NodeJS", "mongo db"], "resume_text": "3 years of experience. Skills: SQL, React.js , machine learning , Docker, NodeJS, mongo db."}
+{"candidate_id": "C172", "city": "Rawalpindi", "years_exp": 5, "raw_skills": ["ReactJS", "Sql ", "ML", "Python", "DOCKER", "Mongo"], "resume_text": "5 years of experience. Skills: ReactJS, Sql , ML, Python, DOCKER, Mongo."}
+{"candidate_id": "C173", "city": "Kohat", "years_exp": 5, "raw_skills": ["Git", "sql", "ReactJS"], "resume_text": "5 years of experience. Skills: Git, sql, ReactJS."}
+{"candidate_id": "C174", "city": "Kohat", "years_exp": 0, "raw_skills": ["Docker", "Node.js"], "resume_text": "0 years of experience. Skills: Docker, Node.js."}
+{"candidate_id": "C175", "city": "Islamabad", "years_exp": 0, "raw_skills": ["node js", "Sql "], "resume_text": "0 years of experience. Skills: node js, Sql ."}
+{"candidate_id": "C176", "city": "Kohat", "years_exp": 0, "raw_skills": ["ReactJS", "SQL"], "resume_text": "0 years of experience. Skills: ReactJS, SQL."}
+{"candidate_id": "C177", "city": "Karachi", "years_exp": 0, "raw_skills": ["Docker"], "resume_text": "0 years of experience. Skills: Docker."}
+{"candidate_id": "C178", "city": "Karachi", "years_exp": 1, "raw_skills": ["Docker", "Sql ", "React", "mongo db"], "resume_text": "1 years of experience. Skills: Docker, Sql , React, mongo db."}
+{"candidate_id": "C179", "city": "Islamabad", "years_exp": 8, "raw_skills": ["ML", "docker ", "sql", "Mongo"], "resume_text": "8 years of experience. Skills: ML, docker , sql, Mongo."}
+{"candidate_id": "C180", "city": "Lahore", "years_exp": 2, "raw_skills": ["mongo db", "Git", "Sql ", "NodeJS"], "resume_text": "2 years of experience. Skills: mongo db, Git, Sql , NodeJS."}
+{"candidate_id": "C181", "city": "Islamabad", "years_exp": 3, "raw_skills": ["Node.js", "ReactJS", "python "], "resume_text": "3 years of experience. Skills: Node.js, ReactJS, python ."}
+{"candidate_id": "C182", "city": "Peshawar", "years_exp": 0, "raw_skills": ["NodeJS", "docker "], "resume_text": "0 years of experience. Skills: NodeJS, docker ."}
+{"candidate_id": "C183", "city": "Lahore", "years_exp": 2, "raw_skills": ["Git", "sql", "React"], "resume_text": "2 years of experience. Skills: Git, sql, React."}
+{"candidate_id": "C184", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["Machine Learning"], "resume_text": "0 years of experience. Skills: Machine Learning."}
+{"candidate_id": "C185", "city": "Islamabad", "years_exp": 5, "raw_skills": ["React.js ", "Node.js", "PYTHON", "docker ", "mongo db"], "resume_text": "5 years of experience. Skills: React.js , Node.js, PYTHON, docker , mongo db."}
+{"candidate_id": "C186", "city": "Kohat", "years_exp": 0, "raw_skills": ["python "], "resume_text": "0 years of experience. Skills: python ."}
+{"candidate_id": "C187", "city": "Karachi", "years_exp": 8, "raw_skills": ["git", "Python", "React", "Node.js"], "resume_text": "8 years of experience. Skills: git, Python, React, Node.js."}
+{"candidate_id": "C188", "city": "Karachi", "years_exp": 5, "raw_skills": ["node js", "PYTHON", "MongoDB", "Sql ", "Git", "ReactJS"], "resume_text": "5 years of experience. Skills: node js, PYTHON, MongoDB, Sql , Git, ReactJS."}
+{"candidate_id": "C189", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["mongo db", "SQL"], "resume_text": "0 years of experience. Skills: mongo db, SQL."}
+{"candidate_id": "C190", "city": "Islamabad", "years_exp": 5, "raw_skills": ["machine learning ", "PYTHON", "Sql "], "resume_text": "5 years of experience. Skills: machine learning , PYTHON, Sql ."}
+{"candidate_id": "C191", "city": "Lahore", "years_exp": 0, "raw_skills": ["DOCKER", "python "], "resume_text": "0 years of experience. Skills: DOCKER, python ."}
+{"candidate_id": "C192", "city": "Rawalpindi", "years_exp": 1, "raw_skills": ["ML", "Git", "PYTHON"], "resume_text": "1 years of experience. Skills: ML, Git, PYTHON."}
+{"candidate_id": "C193", "city": "Rawalpindi", "years_exp": 5, "raw_skills": ["ML", "node js", "python "], "resume_text": "5 years of experience. Skills: ML, node js, python ."}
+{"candidate_id": "C194", "city": "Peshawar", "years_exp": 0, "raw_skills": ["Docker", "Machine Learning"], "resume_text": "0 years of experience. Skills: Docker, Machine Learning."}
+{"candidate_id": "C195", "city": "Lahore", "years_exp": 5, "raw_skills": ["python ", "ReactJS", "node js", "docker ", "machine learning ", "sql"], "resume_text": "5 years of experience. Skills: python , ReactJS, node js, docker , machine learning , sql."}
+{"candidate_id": "C196", "city": "Peshawar", "years_exp": 0, "raw_skills": ["sql"], "resume_text": "0 years of experience. Skills: sql."}
+{"candidate_id": "C197", "city": "Karachi", "years_exp": 8, "raw_skills": ["Sql ", "python ", "ReactJS", "mongo db", "Docker"], "resume_text": "8 years of experience. Skills: Sql , python , ReactJS, mongo db, Docker."}
+{"candidate_id": "C198", "city": "Lahore", "years_exp": 5, "raw_skills": ["ML", "Git", "sql", "React.js ", "Python", "DOCKER"], "resume_text": "5 years of experience. Skills: ML, Git, sql, React.js , Python, DOCKER."}
+{"candidate_id": "C199", "city": "Islamabad", "years_exp": 1, "raw_skills": ["NodeJS", "ReactJS", "ML"], "resume_text": "1 years of experience. Skills: NodeJS, ReactJS, ML."}
+{"candidate_id": "C200", "city": "Peshawar", "years_exp": 5, "raw_skills": ["React.js ", "ML", "Mongo", "docker ", "git", "PYTHON"], "resume_text": "5 years of experience. Skills: React.js , ML, Mongo, docker , git, PYTHON."}
+{"candidate_id": "C201", "city": "Kohat", "years_exp": 0, "raw_skills": ["machine learning ", "Sql "], "resume_text": "0 years of experience. Skills: machine learning , Sql ."}
+{"candidate_id": "C202", "city": "Kohat", "years_exp": 0, "raw_skills": ["Docker"], "resume_text": "0 years of experience. Skills: Docker."}
+{"candidate_id": "C203", "city": "Karachi", "years_exp": 0, "raw_skills": ["ML"], "resume_text": "0 years of experience. Skills: ML."}
+{"candidate_id": "C204", "city": "Peshawar", "years_exp": 3, "raw_skills": ["ReactJS", "ML", "mongo db"], "resume_text": "3 years of experience. Skills: ReactJS, ML, mongo db."}
+{"candidate_id": "C205", "city": "Kohat", "years_exp": 3, "raw_skills": ["Machine Learning", "MongoDB", "React", "DOCKER"], "resume_text": "3 years of experience. Skills: Machine Learning, MongoDB, React, DOCKER."}
+{"candidate_id": "C206", "city": "Peshawar", "years_exp": 2, "raw_skills": ["NodeJS", "React.js ", "git", "MongoDB", "Docker", "Machine Learning"], "resume_text": "2 years of experience. Skills: NodeJS, React.js , git, MongoDB, Docker, Machine Learning."}
+{"candidate_id": "C207", "city": "Islamabad", "years_exp": 2, "raw_skills": ["DOCKER", "python ", "machine learning ", "React"], "resume_text": "2 years of experience. Skills: DOCKER, python , machine learning , React."}
+{"candidate_id": "C208", "city": "Kohat", "years_exp": 3, "raw_skills": ["Sql ", "Git", "Node.js", "Machine Learning", "React"], "resume_text": "3 years of experience. Skills: Sql , Git, Node.js, Machine Learning, React."}
+{"candidate_id": "C209", "city": "Karachi", "years_exp": 8, "raw_skills": ["PYTHON", "React", "Sql ", "Machine Learning", "Git", "NodeJS"], "resume_text": "8 years of experience. Skills: PYTHON, React, Sql , Machine Learning, Git, NodeJS."}
+{"candidate_id": "C210", "city": "Islamabad", "years_exp": 5, "raw_skills": ["git", "DOCKER", "MongoDB", "sql", "python ", "machine learning "], "resume_text": "5 years of experience. Skills: git, DOCKER, MongoDB, sql, python , machine learning ."}
+{"candidate_id": "C211", "city": "Kohat", "years_exp": 1, "raw_skills": ["React.js ", "Git", "Node.js", "Mongo"], "resume_text": "1 years of experience. Skills: React.js , Git, Node.js, Mongo."}
+{"candidate_id": "C212", "city": "Lahore", "years_exp": 1, "raw_skills": ["ReactJS", "DOCKER", "ML", "Node.js"], "resume_text": "1 years of experience. Skills: ReactJS, DOCKER, ML, Node.js."}
+{"candidate_id": "C213", "city": "Islamabad", "years_exp": 0, "raw_skills": ["ReactJS", "machine learning "], "resume_text": "0 years of experience. Skills: ReactJS, machine learning ."}
+{"candidate_id": "C214", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["React"], "resume_text": "0 years of experience. Skills: React."}
+{"candidate_id": "C215", "city": "Islamabad", "years_exp": 3, "raw_skills": ["PYTHON", "GIT ", "docker ", "machine learning ", "SQL"], "resume_text": "3 years of experience. Skills: PYTHON, GIT , docker , machine learning , SQL."}
+{"candidate_id": "C216", "city": "Karachi", "years_exp": 2, "raw_skills": ["docker ", "machine learning ", "sql"], "resume_text": "2 years of experience. Skills: docker , machine learning , sql."}
+{"candidate_id": "C217", "city": "Peshawar", "years_exp": 0, "raw_skills": ["SQL", "Mongo"], "resume_text": "0 years of experience. Skills: SQL, Mongo."}
+{"candidate_id": "C218", "city": "Lahore", "years_exp": 0, "raw_skills": ["git", "MongoDB"], "resume_text": "0 years of experience. Skills: git, MongoDB."}
+{"candidate_id": "C219", "city": "Lahore", "years_exp": 3, "raw_skills": ["machine learning ", "git", "docker ", "React"], "resume_text": "3 years of experience. Skills: machine learning , git, docker , React."}
+{"candidate_id": "C220", "city": "Kohat", "years_exp": 3, "raw_skills": ["Machine Learning", "NodeJS", "mongo db"], "resume_text": "3 years of experience. Skills: Machine Learning, NodeJS, mongo db."}
+{"candidate_id": "C221", "city": "Karachi", "years_exp": 0, "raw_skills": ["python "], "resume_text": "0 years of experience. Skills: python ."}
+{"candidate_id": "C222", "city": "Karachi", "years_exp": 8, "raw_skills": ["MongoDB", "git", "node js", "ReactJS", "sql", "python "], "resume_text": "8 years of experience. Skills: MongoDB, git, node js, ReactJS, sql, python ."}
+{"candidate_id": "C223", "city": "Karachi", "years_exp": 0, "raw_skills": ["GIT "], "resume_text": "0 years of experience. Skills: GIT ."}
+{"candidate_id": "C224", "city": "Peshawar", "years_exp": 0, "raw_skills": ["Machine Learning"], "resume_text": "0 years of experience. Skills: Machine Learning."}
+{"candidate_id": "C225", "city": "Peshawar", "years_exp": 1, "raw_skills": ["Docker", "ReactJS", "Sql ", "python ", "ML", "NodeJS"], "resume_text": "1 years of experience. Skills: Docker, ReactJS, Sql , python , ML, NodeJS."}
+{"candidate_id": "C226", "city": "Islamabad", "years_exp": 2, "raw_skills": ["mongo db", "React", "sql"], "resume_text": "2 years of experience. Skills: mongo db, React, sql."}
+{"candidate_id": "C227", "city": "Islamabad", "years_exp": 2, "raw_skills": ["NodeJS", "DOCKER", "python ", "MongoDB", "React"], "resume_text": "2 years of experience. Skills: NodeJS, DOCKER, python , MongoDB, React."}
+{"candidate_id": "C228", "city": "Lahore", "years_exp": 3, "raw_skills": ["PYTHON", "docker ", "Git", "node js", "React.js ", "SQL"], "resume_text": "3 years of experience. Skills: PYTHON, docker , Git, node js, React.js , SQL."}
+{"candidate_id": "C229", "city": "Islamabad", "years_exp": 3, "raw_skills": ["React.js ", "Mongo", "Sql ", "docker ", "machine learning "], "resume_text": "3 years of experience. Skills: React.js , Mongo, Sql , docker , machine learning ."}
+{"candidate_id": "C230", "city": "Karachi", "years_exp": 1, "raw_skills": ["python ", "React.js ", "GIT ", "DOCKER", "MongoDB", "machine learning "], "resume_text": "1 years of experience. Skills: python , React.js , GIT , DOCKER, MongoDB, machine learning ."}
+{"candidate_id": "C231", "city": "Karachi", "years_exp": 1, "raw_skills": ["PYTHON", "Sql ", "Mongo", "node js"], "resume_text": "1 years of experience. Skills: PYTHON, Sql , Mongo, node js."}
+{"candidate_id": "C232", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["PYTHON"], "resume_text": "0 years of experience. Skills: PYTHON."}
+{"candidate_id": "C233", "city": "Lahore", "years_exp": 0, "raw_skills": ["python "], "resume_text": "0 years of experience. Skills: python ."}
+{"candidate_id": "C234", "city": "Rawalpindi", "years_exp": 2, "raw_skills": ["GIT ", "machine learning ", "NodeJS", "Mongo"], "resume_text": "2 years of experience. Skills: GIT , machine learning , NodeJS, Mongo."}
+{"candidate_id": "C235", "city": "Lahore", "years_exp": 0, "raw_skills": ["Mongo"], "resume_text": "0 years of experience. Skills: Mongo."}
+{"candidate_id": "C236", "city": "Lahore", "years_exp": 5, "raw_skills": ["git", "React.js ", "node js", "Mongo", "DOCKER", "Sql "], "resume_text": "5 years of experience. Skills: git, React.js , node js, Mongo, DOCKER, Sql ."}
+{"candidate_id": "C237", "city": "Karachi", "years_exp": 3, "raw_skills": ["mongo db", "NodeJS", "React.js ", "SQL", "machine learning ", "PYTHON"], "resume_text": "3 years of experience. Skills: mongo db, NodeJS, React.js , SQL, machine learning , PYTHON."}
+{"candidate_id": "C238", "city": "Kohat", "years_exp": 1, "raw_skills": ["machine learning ", "Sql ", "DOCKER", "ReactJS", "git", "python "], "resume_text": "1 years of experience. Skills: machine learning , Sql , DOCKER, ReactJS, git, python ."}
+{"candidate_id": "C239", "city": "Lahore", "years_exp": 1, "raw_skills": ["sql", "ML", "PYTHON"], "resume_text": "1 years of experience. Skills: sql, ML, PYTHON."}
+{"candidate_id": "C240", "city": "Peshawar", "years_exp": 5, "raw_skills": ["MongoDB", "node js", "Sql ", "React.js ", "Machine Learning", "Python"], "resume_text": "5 years of experience. Skills: MongoDB, node js, Sql , React.js , Machine Learning, Python."}
+{"candidate_id": "C241", "city": "Rawalpindi", "years_exp": 5, "raw_skills": ["mongo db", "PYTHON", "git", "Docker"], "resume_text": "5 years of experience. Skills: mongo db, PYTHON, git, Docker."}
+{"candidate_id": "C242", "city": "Kohat", "years_exp": 8, "raw_skills": ["PYTHON", "sql", "NodeJS", "Mongo"], "resume_text": "8 years of experience. Skills: PYTHON, sql, NodeJS, Mongo."}
+{"candidate_id": "C243", "city": "Rawalpindi", "years_exp": 8, "raw_skills": ["machine learning ", "React.js ", "Docker", "PYTHON", "Sql "], "resume_text": "8 years of experience. Skills: machine learning , React.js , Docker, PYTHON, Sql ."}
+{"candidate_id": "C244", "city": "Kohat", "years_exp": 8, "raw_skills": ["React", "mongo db", "NodeJS"], "resume_text": "8 years of experience. Skills: React, mongo db, NodeJS."}
+{"candidate_id": "C245", "city": "Islamabad", "years_exp": 5, "raw_skills": ["python ", "docker ", "ReactJS", "Sql ", "GIT "], "resume_text": "5 years of experience. Skills: python , docker , ReactJS, Sql , GIT ."}
+{"candidate_id": "C246", "city": "Rawalpindi", "years_exp": 2, "raw_skills": ["docker ", "React", "node js", "python "], "resume_text": "2 years of experience. Skills: docker , React, node js, python ."}
+{"candidate_id": "C247", "city": "Islamabad", "years_exp": 1, "raw_skills": ["PYTHON", "machine learning ", "React", "Git"], "resume_text": "1 years of experience. Skills: PYTHON, machine learning , React, Git."}
+{"candidate_id": "C248", "city": "Peshawar", "years_exp": 8, "raw_skills": ["Git", "SQL", "React", "python ", "mongo db", "Machine Learning"], "resume_text": "8 years of experience. Skills: Git, SQL, React, python , mongo db, Machine Learning."}
+{"candidate_id": "C249", "city": "Rawalpindi", "years_exp": 1, "raw_skills": ["Mongo", "DOCKER", "React", "ML", "Sql ", "git"], "resume_text": "1 years of experience. Skills: Mongo, DOCKER, React, ML, Sql , git."}
+{"candidate_id": "C250", "city": "Lahore", "years_exp": 0, "raw_skills": ["NodeJS"], "resume_text": "0 years of experience. Skills: NodeJS."}
+{"candidate_id": "C251", "city": "Lahore", "years_exp": 0, "raw_skills": ["SQL", "machine learning "], "resume_text": "0 years of experience. Skills: SQL, machine learning ."}
+{"candidate_id": "C252", "city": "Karachi", "years_exp": 1, "raw_skills": ["mongo db", "node js", "DOCKER", "git"], "resume_text": "1 years of experience. Skills: mongo db, node js, DOCKER, git."}
+{"candidate_id": "C253", "city": "Peshawar", "years_exp": 5, "raw_skills": ["mongo db", "GIT ", "node js", "sql", "Python", "React.js "], "resume_text": "5 years of experience. Skills: mongo db, GIT , node js, sql, Python, React.js ."}
+{"candidate_id": "C254", "city": "Lahore", "years_exp": 0, "raw_skills": ["React"], "resume_text": "0 years of experience. Skills: React."}
+{"candidate_id": "C255", "city": "Karachi", "years_exp": 8, "raw_skills": ["node js", "ML", "Docker", "sql", "MongoDB", "PYTHON"], "resume_text": "8 years of experience. Skills: node js, ML, Docker, sql, MongoDB, PYTHON."}
+{"candidate_id": "C256", "city": "Lahore", "years_exp": 2, "raw_skills": ["DOCKER", "Machine Learning", "ReactJS"], "resume_text": "2 years of experience. Skills: DOCKER, Machine Learning, ReactJS."}
+{"candidate_id": "C257", "city": "Rawalpindi", "years_exp": 8, "raw_skills": ["MongoDB", "sql", "python "], "resume_text": "8 years of experience. Skills: MongoDB, sql, python ."}
+{"candidate_id": "C258", "city": "Peshawar", "years_exp": 0, "raw_skills": ["NodeJS"], "resume_text": "0 years of experience. Skills: NodeJS."}
+{"candidate_id": "C259", "city": "Islamabad", "years_exp": 1, "raw_skills": ["ReactJS", "git", "NodeJS", "MongoDB", "DOCKER", "machine learning "], "resume_text": "1 years of experience. Skills: ReactJS, git, NodeJS, MongoDB, DOCKER, machine learning ."}
+{"candidate_id": "C260", "city": "Islamabad", "years_exp": 0, "raw_skills": ["node js", "docker "], "resume_text": "0 years of experience. Skills: node js, docker ."}
+{"candidate_id": "C261", "city": "Lahore", "years_exp": 0, "raw_skills": ["Python"], "resume_text": "0 years of experience. Skills: Python."}
+{"candidate_id": "C262", "city": "Rawalpindi", "years_exp": 2, "raw_skills": ["Git", "docker ", "Node.js", "machine learning ", "MongoDB", "SQL"], "resume_text": "2 years of experience. Skills: Git, docker , Node.js, machine learning , MongoDB, SQL."}
+{"candidate_id": "C263", "city": "Karachi", "years_exp": 2, "raw_skills": ["MongoDB", "node js", "Python"], "resume_text": "2 years of experience. Skills: MongoDB, node js, Python."}
+{"candidate_id": "C264", "city": "Islamabad", "years_exp": 3, "raw_skills": ["mongo db", "ML", "Python"], "resume_text": "3 years of experience. Skills: mongo db, ML, Python."}
+{"candidate_id": "C265", "city": "Lahore", "years_exp": 0, "raw_skills": ["React.js "], "resume_text": "0 years of experience. Skills: React.js ."}
+{"candidate_id": "C266", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["ML", "Node.js"], "resume_text": "0 years of experience. Skills: ML, Node.js."}
+{"candidate_id": "C267", "city": "Rawalpindi", "years_exp": 3, "raw_skills": ["GIT ", "React.js ", "DOCKER", "Python"], "resume_text": "3 years of experience. Skills: GIT , React.js , DOCKER, Python."}
+{"candidate_id": "C268", "city": "Islamabad", "years_exp": 5, "raw_skills": ["docker ", "python ", "React", "mongo db", "ML", "SQL"], "resume_text": "5 years of experience. Skills: docker , python , React, mongo db, ML, SQL."}
+{"candidate_id": "C269", "city": "Karachi", "years_exp": 2, "raw_skills": ["mongo db", "React", "machine learning ", "NodeJS"], "resume_text": "2 years of experience. Skills: mongo db, React, machine learning , NodeJS."}
+{"candidate_id": "C270", "city": "Lahore", "years_exp": 3, "raw_skills": ["git", "node js", "React", "docker "], "resume_text": "3 years of experience. Skills: git, node js, React, docker ."}
+{"candidate_id": "C271", "city": "Karachi", "years_exp": 0, "raw_skills": ["python "], "resume_text": "0 years of experience. Skills: python ."}
+{"candidate_id": "C272", "city": "Kohat", "years_exp": 5, "raw_skills": ["node js", "DOCKER", "Sql "], "resume_text": "5 years of experience. Skills: node js, DOCKER, Sql ."}
+{"candidate_id": "C273", "city": "Karachi", "years_exp": 2, "raw_skills": ["Machine Learning", "React.js ", "Python", "node js"], "resume_text": "2 years of experience. Skills: Machine Learning, React.js , Python, node js."}
+{"candidate_id": "C274", "city": "Islamabad", "years_exp": 0, "raw_skills": ["Git"], "resume_text": "0 years of experience. Skills: Git."}
+{"candidate_id": "C275", "city": "Peshawar", "years_exp": 1, "raw_skills": ["git", "mongo db", "Sql ", "ReactJS", "ML"], "resume_text": "1 years of experience. Skills: git, mongo db, Sql , ReactJS, ML."}
+{"candidate_id": "C276", "city": "Islamabad", "years_exp": 8, "raw_skills": ["machine learning ", "Node.js", "React.js ", "Docker", "MongoDB", "python "], "resume_text": "8 years of experience. Skills: machine learning , Node.js, React.js , Docker, MongoDB, python ."}
+{"candidate_id": "C277", "city": "Lahore", "years_exp": 3, "raw_skills": ["Sql ", "Node.js", "git", "React.js ", "machine learning ", "Mongo"], "resume_text": "3 years of experience. Skills: Sql , Node.js, git, React.js , machine learning , Mongo."}
+{"candidate_id": "C278", "city": "Peshawar", "years_exp": 1, "raw_skills": ["DOCKER", "Mongo", "NodeJS", "React", "machine learning ", "PYTHON"], "resume_text": "1 years of experience. Skills: DOCKER, Mongo, NodeJS, React, machine learning , PYTHON."}
+{"candidate_id": "C279", "city": "Kohat", "years_exp": 3, "raw_skills": ["Node.js", "Git", "ML"], "resume_text": "3 years of experience. Skills: Node.js, Git, ML."}
+{"candidate_id": "C280", "city": "Peshawar", "years_exp": 8, "raw_skills": ["Node.js", "machine learning ", "docker ", "python "], "resume_text": "8 years of experience. Skills: Node.js, machine learning , docker , python ."}
+{"candidate_id": "C281", "city": "Peshawar", "years_exp": 3, "raw_skills": ["Docker", "PYTHON", "GIT ", "sql", "Mongo", "ML"], "resume_text": "3 years of experience. Skills: Docker, PYTHON, GIT , sql, Mongo, ML."}
+{"candidate_id": "C282", "city": "Karachi", "years_exp": 3, "raw_skills": ["React", "PYTHON", "GIT ", "sql", "NodeJS", "ML"], "resume_text": "3 years of experience. Skills: React, PYTHON, GIT , sql, NodeJS, ML."}
+{"candidate_id": "C283", "city": "Rawalpindi", "years_exp": 0, "raw_skills": ["GIT ", "MongoDB"], "resume_text": "0 years of experience. Skills: GIT , MongoDB."}
+{"candidate_id": "C284", "city": "Peshawar", "years_exp": 0, "raw_skills": ["node js", "Machine Learning"], "resume_text": "0 years of experience. Skills: node js, Machine Learning."}
+{"candidate_id": "C285", "city": "Islamabad", "years_exp": 2, "raw_skills": ["Git", "SQL", "mongo db", "python ", "DOCKER", "ReactJS"], "resume_text": "2 years of experience. Skills: Git, SQL, mongo db, python , DOCKER, ReactJS."}
+{"candidate_id": "C286", "city": "Lahore", "years_exp": 8, "raw_skills": ["PYTHON", "node js", "git"], "resume_text": "8 years of experience. Skills: PYTHON, node js, git."}
+{"candidate_id": "C287", "city": "Islamabad", "years_exp": 0, "raw_skills": ["Sql "], "resume_text": "0 years of experience. Skills: Sql ."}
+{"candidate_id": "C288", "city": "Kohat", "years_exp": 5, "raw_skills": ["React", "Git", "DOCKER"], "resume_text": "5 years of experience. Skills: React, Git, DOCKER."}
+{"candidate_id": "C289", "city": "Kohat", "years_exp": 8, "raw_skills": ["NodeJS", "React.js ", "DOCKER", "sql", "ML", "GIT "], "resume_text": "8 years of experience. Skills: NodeJS, React.js , DOCKER, sql, ML, GIT ."}
+{"candidate_id": "C290", "city": "Lahore", "years_exp": 8, "raw_skills": ["ML", "Python", "Git"], "resume_text": "8 years of experience. Skills: ML, Python, Git."}
+{"candidate_id": "C291", "city": "Rawalpindi", "years_exp": 3, "raw_skills": ["Machine Learning", "python ", "DOCKER", "ReactJS", "mongo db", "Node.js"], "resume_text": "3 years of experience. Skills: Machine Learning, python , DOCKER, ReactJS, mongo db, Node.js."}
+{"candidate_id": "C292", "city": "Rawalpindi", "years_exp": 3, "raw_skills": ["Node.js", "Git", "sql", "React", "docker ", "machine learning "], "resume_text": "3 years of experience. Skills: Node.js, Git, sql, React, docker , machine learning ."}
+{"candidate_id": "C293", "city": "Peshawar", "years_exp": 0, "raw_skills": ["Machine Learning", "React"], "resume_text": "0 years of experience. Skills: Machine Learning, React."}
+{"candidate_id": "C294", "city": "Karachi", "years_exp": 1, "raw_skills": ["Machine Learning", "git", "ReactJS", "PYTHON", "node js", "Sql "], "resume_text": "1 years of experience. Skills: Machine Learning, git, ReactJS, PYTHON, node js, Sql ."}
+{"candidate_id": "C295", "city": "Islamabad", "years_exp": 0, "raw_skills": ["NodeJS"], "resume_text": "0 years of experience. Skills: NodeJS."}
+{"candidate_id": "C296", "city": "Karachi", "years_exp": 0, "raw_skills": ["git", "python "], "resume_text": "0 years of experience. Skills: git, python ."}
+{"candidate_id": "C297", "city": "Kohat", "years_exp": 8, "raw_skills": ["MongoDB", "Sql ", "git"], "resume_text": "8 years of experience. Skills: MongoDB, Sql , git."}
+{"candidate_id": "C298", "city": "Peshawar", "years_exp": 0, "raw_skills": ["sql", "React"], "resume_text": "0 years of experience. Skills: sql, React."}
+{"candidate_id": "C299", "city": "Peshawar", "years_exp": 0, "raw_skills": ["sql", "mongo db"], "resume_text": "0 years of experience. Skills: sql, mongo db."}
+{"candidate_id": "C300", "city": "Karachi", "years_exp": 1, "raw_skills": ["mongo db", "Machine Learning", "Git", "docker ", "Node.js"], "resume_text": "1 years of experience. Skills: mongo db, Machine Learning, Git, docker , Node.js."}

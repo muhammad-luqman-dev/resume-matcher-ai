@@ -1,0 +1,60 @@
+{"job_id": "J001", "title": "MERN Stack Developer", "required_skills": ["ML", "mongo db", "React.js "], "preferred_skills": ["GIT ", "Node.js"], "created_at": "2026-05-03T10:00:00"}
+{"job_id": "J002", "title": "MERN Stack Developer", "required_skills": ["sql", "ML", "git"], "preferred_skills": ["mongo db", "NodeJS"], "created_at": "2026-01-30T18:00:00"}
+{"job_id": "J003", "title": "Data Analyst", "required_skills": ["python ", "machine learning ", "MongoDB", "NodeJS"], "preferred_skills": ["GIT "], "created_at": "2026-05-08T04:00:00"}
+{"job_id": "J004", "title": "Backend Developer", "required_skills": ["sql", "Machine Learning", "NodeJS"], "preferred_skills": ["Mongo"], "created_at": "2026-05-03T18:00:00"}
+{"job_id": "J005", "title": "Data Analyst", "required_skills": ["Python", "GIT ", "React.js ", "sql"], "preferred_skills": ["Docker", "Mongo"], "created_at": "2026-01-12T18:00:00"}
+{"job_id": "J006", "title": "Frontend Developer", "required_skills": ["ML", "Git", "Mongo", "PYTHON"], "preferred_skills": ["Sql ", "DOCKER"], "created_at": "2026-05-29T22:00:00"}
+{"job_id": "J007", "title": "Python Developer", "required_skills": ["machine learning ", "Mongo"], "preferred_skills": ["Git", "sql"], "created_at": "2026-01-07T15:00:00"}
+{"job_id": "J008", "title": "Backend Developer", "required_skills": ["NodeJS", "python ", "ML"], "preferred_skills": ["Docker", "React.js "], "created_at": "2026-05-04T11:00:00"}
+{"job_id": "J009", "title": "Python Developer", "required_skills": ["Docker", "React.js "], "preferred_skills": ["Python", "Git"], "created_at": "2026-03-29T20:00:00"}
+{"job_id": "J010", "title": "MERN Stack Developer", "required_skills": ["mongo db", "Sql ", "NodeJS", "git"], "preferred_skills": ["Machine Learning"], "created_at": "2026-04-14T20:00:00"}
+{"job_id": "J011", "title": "Data Analyst", "required_skills": ["Git", "python "], "preferred_skills": ["machine learning ", "sql"], "created_at": "2026-04-10T00:00:00"}
+{"job_id": "J012", "title": "ML Intern", "required_skills": ["SQL", "GIT "], "preferred_skills": ["Machine Learning"], "created_at": "2026-05-18T05:00:00"}
+{"job_id": "J013", "title": "Backend Developer", "required_skills": ["DOCKER", "PYTHON", "ReactJS"], "preferred_skills": ["Mongo"], "created_at": "2026-04-10T19:00:00"}
+{"job_id": "J014", "title": "MERN Stack Developer", "required_skills": ["machine learning ", "React.js ", "mongo db", "Sql "], "preferred_skills": ["node js"], "created_at": "2026-01-22T21:00:00"}
+{"job_id": "J015", "title": "Frontend Developer", "required_skills": ["mongo db", "React.js ", "Python"], "preferred_skills": ["node js"], "created_at": "2026-04-10T13:00:00"}
+{"job_id": "J016", "title": "ML Intern", "required_skills": ["GIT ", "node js"], "preferred_skills": ["MongoDB", "Sql "], "created_at": "2026-02-12T15:00:00"}
+{"job_id": "J017", "title": "MERN Stack Developer", "required_skills": ["machine learning ", "Git"], "preferred_skills": ["mongo db"], "created_at": "2026-01-03T15:00:00"}
+{"job_id": "J018", "title": "Frontend Developer", "required_skills": ["docker ", "Mongo"], "preferred_skills": ["ML", "git"], "created_at": "2026-02-12T02:00:00"}
+{"job_id": "J019", "title": "Frontend Developer", "required_skills": ["SQL", "PYTHON"], "preferred_skills": ["ReactJS"], "created_at": "2026-02-13T14:00:00"}
+{"job_id": "J020", "title": "Data Analyst", "required_skills": ["Node.js", "Sql ", "python ", "React.js "], "preferred_skills": ["Git", "mongo db"], "created_at": "2026-01-27T23:00:00"}
+{"job_id": "J021", "title": "Frontend Developer", "required_skills": ["Python", "mongo db"], "preferred_skills": ["React", "Machine Learning"], "created_at": "2026-02-23T23:00:00"}
+{"job_id": "J022", "title": "ML Intern", "required_skills": ["Git", "node js", "sql", "DOCKER"], "preferred_skills": ["ML", "PYTHON"], "created_at": "2026-05-18T05:00:00"}
+{"job_id": "J023", "title": "MERN Stack Developer", "required_skills": ["sql", "Docker", "ReactJS", "GIT "], "preferred_skills": ["Python", "Mongo"], "created_at": "2026-02-03T07:00:00"}
+{"job_id": "J024", "title": "Data Analyst", "required_skills": ["Mongo", "GIT ", "ML", "DOCKER"], "preferred_skills": ["sql", "python "], "created_at": "2026-04-26T02:00:00"}
+{"job_id": "J025", "title": "Backend Developer", "required_skills": ["sql", "ML"], "preferred_skills": ["React.js ", "MongoDB"], "created_at": "2026-01-24T23:00:00"}
+{"job_id": "J026", "title": "MERN Stack Developer", "required_skills": ["Node.js", "git", "sql", "mongo db"], "preferred_skills": ["docker ", "ML"], "created_at": "2026-05-21T18:00:00"}
+{"job_id": "J027", "title": "MERN Stack Developer", "required_skills": ["ML", "Docker", "Python", "Git"], "preferred_skills": ["sql", "ReactJS"], "created_at": "2026-01-01T13:00:00"}
+{"job_id": "J028", "title": "Backend Developer", "required_skills": ["sql", "Node.js", "ReactJS", "PYTHON"], "preferred_skills": ["machine learning "], "created_at": "2026-02-12T01:00:00"}
+{"job_id": "J029", "title": "Backend Developer", "required_skills": ["MongoDB", "docker ", "Machine Learning", "Python"], "preferred_skills": ["Sql ", "Git"], "created_at": "2026-05-13T21:00:00"}
+{"job_id": "J030", "title": "MERN Stack Developer", "required_skills": ["ML", "GIT "], "preferred_skills": ["Python"], "created_at": "2026-05-03T02:00:00"}
+{"job_id": "J031", "title": "Frontend Developer", "required_skills": ["NodeJS", "Python", "ReactJS"], "preferred_skills": ["Machine Learning"], "created_at": "2026-02-06T02:00:00"}
+{"job_id": "J032", "title": "MERN Stack Developer", "required_skills": ["ReactJS", "Mongo", "DOCKER", "NodeJS"], "preferred_skills": ["SQL"], "created_at": "2026-01-23T03:00:00"}
+{"job_id": "J033", "title": "Frontend Developer", "required_skills": ["Machine Learning", "mongo db"], "preferred_skills": ["React.js ", "Node.js"], "created_at": "2026-03-05T17:00:00"}
+{"job_id": "J034", "title": "Backend Developer", "required_skills": ["PYTHON", "GIT ", "Machine Learning", "React.js "], "preferred_skills": ["NodeJS", "sql"], "created_at": "2026-01-14T07:00:00"}
+{"job_id": "J035", "title": "Backend Developer", "required_skills": ["MongoDB", "DOCKER", "Machine Learning"], "preferred_skills": ["sql"], "created_at": "2026-03-23T04:00:00"}
+{"job_id": "J036", "title": "Backend Developer", "required_skills": ["Machine Learning", "Sql ", "Docker", "Node.js"], "preferred_skills": ["mongo db", "Python"], "created_at": "2026-01-11T01:00:00"}
+{"job_id": "J037", "title": "Frontend Developer", "required_skills": ["GIT ", "Mongo", "machine learning ", "Docker"], "preferred_skills": ["python ", "React"], "created_at": "2026-03-21T02:00:00"}
+{"job_id": "J038", "title": "Data Analyst", "required_skills": ["machine learning ", "Mongo"], "preferred_skills": ["Sql "], "created_at": "2026-01-17T09:00:00"}
+{"job_id": "J039", "title": "Data Analyst", "required_skills": ["Python", "NodeJS", "DOCKER"], "preferred_skills": ["Mongo"], "created_at": "2026-01-15T09:00:00"}
+{"job_id": "J040", "title": "ML Intern", "required_skills": ["Node.js", "python ", "ML", "DOCKER"], "preferred_skills": ["GIT "], "created_at": "2026-03-08T05:00:00"}
+{"job_id": "J041", "title": "Frontend Developer", "required_skills": ["NodeJS", "git"], "preferred_skills": ["PYTHON", "React"], "created_at": "2026-03-09T22:00:00"}
+{"job_id": "J042", "title": "Frontend Developer", "required_skills": ["docker ", "Mongo", "SQL", "ReactJS"], "preferred_skills": ["Python"], "created_at": "2026-03-07T03:00:00"}
+{"job_id": "J043", "title": "MERN Stack Developer", "required_skills": ["MongoDB", "Machine Learning", "SQL", "python "], "preferred_skills": ["git"], "created_at": "2026-04-09T04:00:00"}
+{"job_id": "J044", "title": "Python Developer", "required_skills": ["Mongo", "ReactJS"], "preferred_skills": ["NodeJS", "Docker"], "created_at": "2026-05-27T11:00:00"}
+{"job_id": "J045", "title": "Backend Developer", "required_skills": ["React", "NodeJS", "sql", "python "], "preferred_skills": ["mongo db"], "created_at": "2026-01-23T17:00:00"}
+{"job_id": "J046", "title": "Backend Developer", "required_skills": ["Mongo", "React.js "], "preferred_skills": ["SQL", "git"], "created_at": "2026-04-05T18:00:00"}
+{"job_id": "J047", "title": "Data Analyst", "required_skills": ["React", "Python"], "preferred_skills": ["Mongo"], "created_at": "2026-03-30T20:00:00"}
+{"job_id": "J048", "title": "MERN Stack Developer", "required_skills": ["PYTHON", "GIT "], "preferred_skills": ["ML", "MongoDB"], "created_at": "2026-02-22T16:00:00"}
+{"job_id": "J049", "title": "Data Analyst", "required_skills": ["Python", "Node.js", "machine learning "], "preferred_skills": ["ReactJS", "DOCKER"], "created_at": "2026-04-06T14:00:00"}
+{"job_id": "J050", "title": "Data Analyst", "required_skills": ["React", "machine learning "], "preferred_skills": ["Mongo"], "created_at": "2026-01-16T13:00:00"}
+{"job_id": "J051", "title": "Backend Developer", "required_skills": ["sql", "React.js "], "preferred_skills": ["GIT "], "created_at": "2026-03-25T10:00:00"}
+{"job_id": "J052", "title": "ML Intern", "required_skills": ["Node.js", "Docker", "Git"], "preferred_skills": ["SQL"], "created_at": "2026-04-26T14:00:00"}
+{"job_id": "J053", "title": "Data Analyst", "required_skills": ["ML", "git", "NodeJS"], "preferred_skills": ["MongoDB"], "created_at": "2026-01-24T05:00:00"}
+{"job_id": "J054", "title": "Python Developer", "required_skills": ["MongoDB", "GIT ", "React"], "preferred_skills": ["NodeJS"], "created_at": "2026-04-12T16:00:00"}
+{"job_id": "J055", "title": "Python Developer", "required_skills": ["Sql ", "GIT ", "node js", "Python"], "preferred_skills": ["MongoDB", "ML"], "created_at": "2026-01-27T04:00:00"}
+{"job_id": "J056", "title": "Frontend Developer", "required_skills": ["mongo db", "NodeJS"], "preferred_skills": ["GIT "], "created_at": "2026-01-22T18:00:00"}
+{"job_id": "J057", "title": "Python Developer", "required_skills": ["Python", "Docker", "NodeJS"], "preferred_skills": ["MongoDB"], "created_at": "2026-01-11T14:00:00"}
+{"job_id": "J058", "title": "ML Intern", "required_skills": ["GIT ", "mongo db"], "preferred_skills": ["Python", "docker "], "created_at": "2026-02-24T05:00:00"}
+{"job_id": "J059", "title": "Python Developer", "required_skills": ["React.js ", "python ", "sql"], "preferred_skills": ["ML", "node js"], "created_at": "2026-05-03T01:00:00"}
+{"job_id": "J060", "title": "Frontend Developer", "required_skills": ["React.js ", "Mongo", "Node.js"], "preferred_skills": ["sql", "machine learning "], "created_at": "2026-04-02T15:00:00"}
