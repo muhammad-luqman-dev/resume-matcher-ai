@@ -73,7 +73,7 @@ capped at 40.
 
 **Chronological split.** Applications are split by date, not randomly:
 
-- Train: January to April 2026V
+- Train: January to April 2026
 - Validation: May 2026
 - Test: June 2026
 
